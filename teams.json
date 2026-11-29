@@ -107,18 +107,11 @@
   "manual_games": {
     "6-M-White": [
       {
-        "date": "2026-11-27",
-        "time": "17:45",
-        "opponent": "Cranston",
-        "location": "Mass Premier Courts, 29 Green St, Foxborough, MA 02035",
-        "notes": "A division"
-      },
-      {
         "date": "2026-11-28",
         "time": "09:05",
         "opponent": "West Warwick",
         "score": "35-40",
-        "location": "Mass Premier Courts, 29 Green St, Foxborough, MA 02035",
+        "location": "Fieldhouse Mansfield, 31 Oxford Rd, Mansfield, MA 02048",
         "notes": "B division"
       },
       {
@@ -126,7 +119,7 @@
         "time": "11:15",
         "opponent": "Warwick",
         "score": "46-42",
-        "location": "Mass Premier Courts, 29 Green St, Foxborough, MA 02035",
+        "location": "Fieldhouse Mansfield, 31 Oxford Rd, Mansfield, MA 02048",
         "notes": "B division"
       }
     ]
