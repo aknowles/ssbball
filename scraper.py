@@ -925,6 +925,15 @@ def generate_manual_games(config: dict, team_configs: list[dict]) -> list[dict]:
                 continue
 
             home_away = str(entry.get('home_away', '')).strip()
+            # Optional final score, entered as "score": "35-40" (team first)
+            team_score = opponent_score = won_lost = ''
+            score_match = re.fullmatch(r'\s*(\d+)\s*-\s*(\d+)\s*', str(entry.get('score', '')))
+            if score_match:
+                team_score, opponent_score = score_match.groups()
+                diff = int(team_score) - int(opponent_score)
+                won_lost = 'W' if diff > 0 else 'L' if diff < 0 else 'T'
+            elif entry.get('score'):
+                logger.warning(f"Invalid manual game score for {team_key}: {entry.get('score')}")
             game = {
                 'datetime': game_dt,
                 'opponent': opponent,
@@ -941,9 +950,9 @@ def generate_manual_games(config: dict, team_configs: list[dict]) -> list[dict]:
                 # Home/away is usually unknown for outside tournaments, so
                 # only suggest a jersey when it was entered.
                 'jerseys': config.get('jerseys', {}) if home_away else {},
-                'team_score': '',
-                'opponent_score': '',
-                'won_lost': '',
+                'team_score': team_score,
+                'opponent_score': opponent_score,
+                'won_lost': won_lost,
                 'notes': entry.get('notes', ''),
                 'manual': True
             }

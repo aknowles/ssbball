@@ -157,7 +157,7 @@ Add recurring practice schedules that appear in team calendars alongside games:
 }
 ```
 
-`date`, `time` (24h) and `opponent` are required. Optional: `location`, `notes`, `duration` (minutes, default 60), `home_away` (`"Home"`/`"Away"`), `tournament` (default `true`, shows 🏆). They appear in the team's calendars and on the page, trigger change alerts, and are dropped if a league lists the same game at the same time. `rollover_season.py --apply` clears them.
+`date`, `time` (24h) and `opponent` are required. Optional: `location`, `notes`, `duration` (minutes, default 60), `home_away` (`"Home"`/`"Away"`), `tournament` (default `true`, shows 🏆), `score` (final score with your team first, e.g. `"35-40"`). They appear in the team's calendars and on the page, trigger change alerts, and are dropped if a league lists the same game at the same time. `rollover_season.py --apply` clears them.
 
 **Tourney Machine tournaments:** For an outside tournament run on Tourney Machine (SportsEngine Tourney), add one link under a top-level `tourney_machine` key instead of typing games in by hand:
 
