@@ -98,12 +98,19 @@
       }
     ]
   },
+  "tourney_machine": [
+    {
+      "name": "Starland's Thanksgiving Classic",
+      "url": "https://tourneymachine.com/Public/Results/Tournament.aspx?IDTournament=h20261110211558656fa13719b06af42"
+    }
+  ],
   "manual_games": {
     "6-M-White": [
       {
         "date": "2026-11-28",
         "time": "09:05",
         "opponent": "West Warwick",
+        "score": "35-40",
         "location": "Fieldhouse Mansfield, 31 Oxford Rd, Mansfield, MA 02048",
         "notes": "B division"
       },
@@ -111,6 +118,7 @@
         "date": "2026-11-28",
         "time": "11:15",
         "opponent": "Warwick",
+        "score": "46-42",
         "location": "Fieldhouse Mansfield, 31 Oxford Rd, Mansfield, MA 02048",
         "notes": "B division"
       }
