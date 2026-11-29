@@ -4197,6 +4197,22 @@ def generate_index_html(calendars: list[dict], base_url: str, town_name: str, in
 
         <div class="faq-item">
             <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button" aria-expanded="false">
+                Are tournament games included?
+                <span class="arrow" aria-hidden="true">▼</span>
+            </div>
+            <div class="faq-answer">
+                <p>Tournament and playoff games are marked with 🏆. They get here in one of three ways:</p>
+                <ul>
+                    <li><strong>League playoffs and tournaments</strong> that the league posts on its own website are picked up automatically.</li>
+                    <li><strong>Outside tournaments run on Tourney Machine</strong> (SportsEngine Tourney) are followed automatically once we have a link to the tournament. Times, courts, playoff games and final scores then update hourly, and each calendar event links to the team's live schedule.</li>
+                    <li><strong>Other outside tournaments</strong> are entered by hand, so they may be missing or lag behind changes.</li>
+                </ul>
+                <p>If your team is in a tournament that isn't showing, <a href="https://github.com/aknowles/ssbball/issues">submit a GitHub issue</a> with your team and the tournament's schedule link. For Tourney Machine, the "Check out ... on SE Tourney!" share link for any one team is enough to cover every team from town. Playoff games only appear once the tournament has assigned teams to them, so check the tournament's own site on the day.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button" aria-expanded="false">
                 How often does the schedule data update?
                 <span class="arrow" aria-hidden="true">▼</span>
             </div>
