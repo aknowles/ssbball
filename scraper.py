@@ -1866,7 +1866,8 @@ def dedupe_games(games: list[dict]) -> list[dict]:
 
     Matches games by datetime, normalized opponent name, and grade.
     When duplicates are found, prefers the league game (is_tournament=False)
-    over the non-league/tournament game.
+    over the non-league/tournament game. Manual and Tourney Machine games are
+    also dropped when a league lists the same game under a longer team name.
     """
     # Sort so league games come first (is_tournament=False before True)
     # This ensures league games are kept when duplicates are found
@@ -1880,8 +1881,37 @@ def dedupe_games(games: list[dict]) -> list[dict]:
         if key not in seen:
             seen[key] = game
 
+    # A hand-entered or Tourney Machine game rarely names the opponent the way
+    # a league does ("Warwick" vs "Warwick (Belleville) 6B D1"), so the exact
+    # match above misses it. Drop such a game when a league lists one for the
+    # same team that day, either at about the same time or against the same
+    # opponent once any "(...)" qualifier is ignored.
+    def base_opponent(game):
+        return re.sub(r'\s*\([^)]*\)', '', normalize_opponent(game['opponent'])).strip()
+
+    def same_game(manual, listed):
+        if any(str(manual.get(f, '')).lower() != str(listed.get(f, '')).lower() for f in ('grade', 'gender', 'color')):
+            return False
+        if manual['datetime'].date() != listed['datetime'].date():
+            return False
+        close = abs(manual['datetime'] - listed['datetime']) <= timedelta(minutes=30)
+        return close or base_opponent(manual) == base_opponent(listed)
+
+    # Each league game replaces at most one such game (the closest in time),
+    # so a same-day rematch that only one source lists is not lost.
+    kept = list(seen.values())
+    replaced = set()
+    for listed in kept:
+        if listed.get('manual'):
+            continue
+        matches = [g for g in kept if g.get('manual') and id(g) not in replaced and same_game(g, listed)]
+        if matches:
+            closest = min(matches, key=lambda g: abs(g['datetime'] - listed['datetime']))
+            replaced.add(id(closest))
+    kept = [g for g in kept if id(g) not in replaced]
+
     # Return games in their original order (by datetime)
-    return sorted(seen.values(), key=lambda g: g['datetime'])
+    return sorted(kept, key=lambda g: g['datetime'])
 
 
 def generate_ical(games: list[dict], calendar_name: str, calendar_id: str) -> bytes:
