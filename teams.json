@@ -315,8 +315,21 @@
           "notes": "Milton Academy ACC Gym, Court 2"
         }
       ],
-      "adhoc": [],
-      "modifications": []
+      "adhoc": [
+        {
+          "date": "2026-12-19",
+          "time": "09:30",
+          "duration": 90,
+          "location": "75 Edge Hill Rd, Milton, MA 02186",
+          "notes": "Cunningham Elementary School gym (one-time swap with 4th Girls Red)"
+        }
+      ],
+      "modifications": [
+        {
+          "date": "2026-12-15",
+          "action": "cancel"
+        }
+      ]
     },
     "6-M-White": {
       "recurring": [
@@ -875,8 +888,21 @@
           "notes": "Cunningham Elementary School gym"
         }
       ],
-      "adhoc": [],
-      "modifications": []
+      "adhoc": [
+        {
+          "date": "2026-12-15",
+          "time": "18:15",
+          "duration": 90,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy ACC Gym, Court 1 (one-time swap with 6th Boys Red)"
+        }
+      ],
+      "modifications": [
+        {
+          "date": "2026-12-19",
+          "action": "cancel"
+        }
+      ]
     },
     "4-F-Black": {
       "recurring": [
