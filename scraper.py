@@ -782,6 +782,13 @@ def generate_practice_events(config: dict, team_key: str, team_name: str, short_
         while current <= season_end:
             date_str = current.strftime('%Y-%m-%d')
 
+            # A modification applies to this one date only, so work on copies
+            # and leave the recurring values intact for the following weeks.
+            event_dt = current
+            event_duration = duration
+            event_location = location
+            event_notes = notes
+
             # Check for modifications on this date
             if date_str in mod_by_date:
                 mod = mod_by_date[date_str]
@@ -794,41 +801,41 @@ def generate_practice_events(config: dict, team_key: str, team_name: str, short_
                     if mod.get('time'):
                         try:
                             mod_hour, mod_minute = map(int, mod['time'].split(':'))
-                            current = current.replace(hour=mod_hour, minute=mod_minute)
+                            event_dt = current.replace(hour=mod_hour, minute=mod_minute)
                         except ValueError:
                             pass
                     if mod.get('duration'):
-                        duration = mod['duration']
+                        event_duration = mod['duration']
                     if mod.get('location'):
-                        location = mod['location']
+                        event_location = mod['location']
                     if mod.get('notes'):
-                        notes = mod['notes']
+                        event_notes = mod['notes']
 
             # Check for blackout dates (school vacations)
-            blackout_reason = is_blackout_date(current, blackouts)
+            blackout_reason = is_blackout_date(event_dt, blackouts)
             if blackout_reason:
-                logger.info(f"Skipping practice on {current.date()} for {team_key} - {blackout_reason}")
+                logger.info(f"Skipping practice on {event_dt.date()} for {team_key} - {blackout_reason}")
                 current += timedelta(weeks=1)
                 continue
 
             # Check for game conflicts before creating practice
-            if conflicts_with_game(current, duration):
-                logger.info(f"Skipping practice on {current.date()} for {team_key} - conflicts with game")
+            if conflicts_with_game(event_dt, event_duration):
+                logger.info(f"Skipping practice on {event_dt.date()} for {team_key} - conflicts with game")
                 current += timedelta(weeks=1)
                 continue
 
             # Create practice event
             event = {
-                'datetime': current,
+                'datetime': event_dt,
                 'opponent': '',  # No opponent for practice
-                'location': location,
+                'location': event_location,
                 'team_name': team_name,
                 'short_name': short_name,
                 'game_type': 'practice',
                 'league': 'Practice',
                 'is_practice': True,
-                'duration': duration,
-                'notes': notes,
+                'duration': event_duration,
+                'notes': event_notes,
                 'grade': team_key.split('-')[0] if '-' in team_key else '',
                 'gender': team_key.split('-')[1] if '-' in team_key and len(team_key.split('-')) > 1 else '',
                 'color': team_key.split('-')[2] if '-' in team_key and len(team_key.split('-')) > 2 else ''
