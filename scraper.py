@@ -256,7 +256,8 @@ def detect_changes(previous_state: dict, current_games: list[dict], current_prac
             curr_state = game_to_state(game)
 
             time_changed = prev.get('datetime') != curr_state.get('datetime')
-            location_changed = prev.get('location') != curr_state.get('location')
+            # Correct the stored name first so a spelling fix alone is not reported as a move
+            location_changed = fix_venue_name(prev.get('location', '')) != curr_state.get('location')
 
             if time_changed or location_changed:
                 changes['modified'].append({
@@ -1716,7 +1717,7 @@ def parse_schedule_response(data, team_config: dict) -> list[dict]:
 
             # Build full location with address
             venue = item.get('location', item.get('loc', item.get('facility', ''))) or ''
-            venue = str(venue).strip()
+            venue = fix_venue_name(str(venue).strip())
             street = str(item.get('street', '') or '').strip()
             citystzip = str(item.get('citystzip', '') or '').strip()
             directions = str(item.get('directions', '') or '').strip()
@@ -1838,6 +1839,15 @@ def fetch_team_games(config: dict, include_nl_games: bool = True) -> list[dict]:
             games.extend(nl_games)
 
     return games
+
+
+def fix_venue_name(venue: str) -> str:
+    """Correct venue names that are misspelled or abbreviated in the league's data."""
+    # "Dan Barros ..." is a league typo for the Dana Barros Basketball Club
+    venue = re.sub(r'\bDan Barros\b', 'Dana Barros', venue)
+    # "Dana Barros - 2" is the league's shorthand for Court 2
+    venue = re.sub(r'^Dana Barros\s*-\s*(\d+)\b', r'Dana Barros Basketball Club Court \1', venue)
+    return venue
 
 
 def normalize_opponent(opponent: str) -> str:
