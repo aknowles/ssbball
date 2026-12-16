@@ -142,7 +142,15 @@
           "notes": "Milton Academy ACC Gym, Court 2"
         }
       ],
-      "adhoc": [],
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "17:00",
+          "duration": 90,
+          "location": "75 Edge Hill Rd, Milton, MA 02186",
+          "notes": "Cunningham Elementary School gym (New Year's practice schedule)"
+        }
+      ],
       "modifications": []
     },
     "8-M-White": {
@@ -162,7 +170,15 @@
           "notes": "Milton Academy ACC Gym, Court 2"
         }
       ],
-      "adhoc": [],
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "17:00",
+          "duration": 90,
+          "location": "75 Edge Hill Rd, Milton, MA 02186",
+          "notes": "Cunningham Elementary School gym (New Year's practice schedule)"
+        }
+      ],
       "modifications": []
     },
     "8-M-Black": {
@@ -182,7 +198,15 @@
           "notes": "Milton Academy ACC Gym, Court 1"
         }
       ],
-      "adhoc": [],
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "15:30",
+          "duration": 90,
+          "location": "55 Edge Hill Rd, Milton, MA 02186",
+          "notes": "Collicot Elementary School gym (New Year's practice schedule)"
+        }
+      ],
       "modifications": []
     },
     "8-M-Silver": {
@@ -202,7 +226,15 @@
           "notes": "Milton Academy ACC Gym, Court 1"
         }
       ],
-      "adhoc": [],
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "15:30",
+          "duration": 90,
+          "location": "55 Edge Hill Rd, Milton, MA 02186",
+          "notes": "Collicot Elementary School gym (New Year's practice schedule)"
+        }
+      ],
       "modifications": []
     },
     "8-M-Gray": {
@@ -215,7 +247,15 @@
           "notes": "Cunningham Elementary School gym (full court)"
         }
       ],
-      "adhoc": [],
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "15:30",
+          "duration": 90,
+          "location": "75 Edge Hill Rd, Milton, MA 02186",
+          "notes": "Cunningham Elementary School gym (New Year's practice schedule)"
+        }
+      ],
       "modifications": []
     },
     "7-M-Red": {
@@ -235,8 +275,23 @@
           "notes": "Milton Academy ACC Gym, Court 1"
         }
       ],
-      "adhoc": [],
-      "modifications": []
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "14:00",
+          "duration": 90,
+          "location": "75 Edge Hill Rd, Milton, MA 02186",
+          "notes": "Cunningham Elementary School gym (New Year's practice schedule)"
+        }
+      ],
+      "modifications": [
+        {
+          "date": "2027-01-04",
+          "action": "modify",
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (ACC closed)"
+        }
+      ]
     },
     "7-M-White": {
       "recurring": [
@@ -255,8 +310,23 @@
           "notes": "Milton Academy ACC Gym, Court 1"
         }
       ],
-      "adhoc": [],
-      "modifications": []
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "14:00",
+          "duration": 90,
+          "location": "75 Edge Hill Rd, Milton, MA 02186",
+          "notes": "Cunningham Elementary School gym (New Year's practice schedule)"
+        }
+      ],
+      "modifications": [
+        {
+          "date": "2027-01-04",
+          "action": "modify",
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (ACC closed)"
+        }
+      ]
     },
     "7-M-Black": {
       "recurring": [
@@ -275,8 +345,24 @@
           "notes": "Collicot Elementary School gym"
         }
       ],
-      "adhoc": [],
-      "modifications": []
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "14:00",
+          "duration": 90,
+          "location": "55 Edge Hill Rd, Milton, MA 02186",
+          "notes": "Collicot Elementary School gym (New Year's practice schedule)"
+        }
+      ],
+      "modifications": [
+        {
+          "date": "2027-01-04",
+          "action": "modify",
+          "time": "19:30",
+          "location": "187 Blue Hills Pkwy, Milton, MA 02186",
+          "notes": "Tucker Elementary School gym (ACC closed)"
+        }
+      ]
     },
     "7-M-Silver": {
       "recurring": [
@@ -295,8 +381,24 @@
           "notes": "Collicot Elementary School gym"
         }
       ],
-      "adhoc": [],
-      "modifications": []
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "14:00",
+          "duration": 90,
+          "location": "55 Edge Hill Rd, Milton, MA 02186",
+          "notes": "Collicot Elementary School gym (New Year's practice schedule)"
+        }
+      ],
+      "modifications": [
+        {
+          "date": "2027-01-04",
+          "action": "modify",
+          "time": "19:30",
+          "location": "187 Blue Hills Pkwy, Milton, MA 02186",
+          "notes": "Tucker Elementary School gym (ACC closed)"
+        }
+      ]
     },
     "6-M-Red": {
       "recurring": [
@@ -322,6 +424,13 @@
           "duration": 90,
           "location": "75 Edge Hill Rd, Milton, MA 02186",
           "notes": "Cunningham Elementary School gym (one-time swap with 4th Girls Red)"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "11:00",
+          "duration": 90,
+          "location": "55 Edge Hill Rd, Milton, MA 02186",
+          "notes": "Collicot Elementary School gym (New Year's practice schedule)"
         }
       ],
       "modifications": [
@@ -349,7 +458,12 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "cancel"
+        }
+      ]
     },
     "6-M-Silver": {
       "recurring": [
@@ -369,7 +483,12 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "cancel"
+        }
+      ]
     },
     "6-M-Black": {
       "recurring": [
@@ -629,7 +748,14 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-04",
+          "action": "modify",
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (ACC closed)"
+        }
+      ]
     },
     "8-F-White": {
       "recurring": [
@@ -648,8 +774,23 @@
           "notes": "Milton Academy ACC Gym, Court 1"
         }
       ],
-      "adhoc": [],
-      "modifications": []
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "15:30",
+          "duration": 90,
+          "location": "75 Edge Hill Rd, Milton, MA 02186",
+          "notes": "Cunningham Elementary School gym (New Year's practice schedule)"
+        }
+      ],
+      "modifications": [
+        {
+          "date": "2027-01-04",
+          "action": "modify",
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (ACC closed)"
+        }
+      ]
     },
     "8-F-Black": {
       "recurring": [
@@ -668,8 +809,23 @@
           "notes": "Cunningham Elementary School gym"
         }
       ],
-      "adhoc": [],
-      "modifications": []
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "15:30",
+          "duration": 90,
+          "location": "187 Blue Hills Pkwy, Milton, MA 02186",
+          "notes": "Tucker Elementary School gym (New Year's practice schedule)"
+        }
+      ],
+      "modifications": [
+        {
+          "date": "2026-12-17",
+          "action": "modify",
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (moved from Cunningham for special election)"
+        }
+      ]
     },
     "8-F-Silver": {
       "recurring": [
@@ -688,8 +844,23 @@
           "notes": "Cunningham Elementary School gym"
         }
       ],
-      "adhoc": [],
-      "modifications": []
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "15:30",
+          "duration": 90,
+          "location": "187 Blue Hills Pkwy, Milton, MA 02186",
+          "notes": "Tucker Elementary School gym (New Year's practice schedule)"
+        }
+      ],
+      "modifications": [
+        {
+          "date": "2026-12-17",
+          "action": "modify",
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (moved from Cunningham for special election)"
+        }
+      ]
     },
     "7-F-Red": {
       "recurring": [
@@ -708,8 +879,24 @@
           "notes": "Collicot Elementary School gym"
         }
       ],
-      "adhoc": [],
-      "modifications": []
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "11:00",
+          "duration": 90,
+          "location": "55 Edge Hill Rd, Milton, MA 02186",
+          "notes": "Collicot Elementary School gym (New Year's practice schedule)"
+        }
+      ],
+      "modifications": [
+        {
+          "date": "2027-01-04",
+          "action": "modify",
+          "time": "18:00",
+          "location": "187 Blue Hills Pkwy, Milton, MA 02186",
+          "notes": "Tucker Elementary School gym (ACC closed)"
+        }
+      ]
     },
     "7-F-White": {
       "recurring": [
@@ -729,7 +916,15 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-04",
+          "action": "modify",
+          "time": "18:00",
+          "location": "187 Blue Hills Pkwy, Milton, MA 02186",
+          "notes": "Tucker Elementary School gym (ACC closed)"
+        }
+      ]
     },
     "7-F-Silver": {
       "recurring": [
@@ -768,8 +963,23 @@
           "notes": "Cunningham Elementary School gym"
         }
       ],
-      "adhoc": [],
-      "modifications": []
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "14:00",
+          "duration": 90,
+          "location": "187 Blue Hills Pkwy, Milton, MA 02186",
+          "notes": "Tucker Elementary School gym (New Year's practice schedule)"
+        }
+      ],
+      "modifications": [
+        {
+          "date": "2026-12-17",
+          "action": "modify",
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (moved from Cunningham for special election)"
+        }
+      ]
     },
     "6-F-White": {
       "recurring": [
@@ -788,8 +998,23 @@
           "notes": "Cunningham Elementary School gym"
         }
       ],
-      "adhoc": [],
-      "modifications": []
+      "adhoc": [
+        {
+          "date": "2027-01-02",
+          "time": "14:00",
+          "duration": 90,
+          "location": "187 Blue Hills Pkwy, Milton, MA 02186",
+          "notes": "Tucker Elementary School gym (New Year's practice schedule)"
+        }
+      ],
+      "modifications": [
+        {
+          "date": "2026-12-17",
+          "action": "modify",
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (moved from Cunningham for special election)"
+        }
+      ]
     },
     "6-F-Black": {
       "recurring": [
