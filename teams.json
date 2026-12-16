@@ -207,7 +207,14 @@
           "notes": "Collicot Elementary School gym (New Year's practice schedule)"
         }
       ],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2026-12-15",
+          "action": "modify",
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (moved from Cunningham for special election)"
+        }
+      ]
     },
     "8-M-Silver": {
       "recurring": [
@@ -235,7 +242,14 @@
           "notes": "Collicot Elementary School gym (New Year's practice schedule)"
         }
       ],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2026-12-15",
+          "action": "modify",
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (moved from Cunningham for special election)"
+        }
+      ]
     },
     "8-M-Gray": {
       "recurring": [
@@ -818,14 +832,7 @@
           "notes": "Tucker Elementary School gym (New Year's practice schedule)"
         }
       ],
-      "modifications": [
-        {
-          "date": "2026-12-17",
-          "action": "modify",
-          "location": "170 Centre St, Milton, MA 02186",
-          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (moved from Cunningham for special election)"
-        }
-      ]
+      "modifications": []
     },
     "8-F-Silver": {
       "recurring": [
@@ -853,14 +860,7 @@
           "notes": "Tucker Elementary School gym (New Year's practice schedule)"
         }
       ],
-      "modifications": [
-        {
-          "date": "2026-12-17",
-          "action": "modify",
-          "location": "170 Centre St, Milton, MA 02186",
-          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (moved from Cunningham for special election)"
-        }
-      ]
+      "modifications": []
     },
     "7-F-Red": {
       "recurring": [
@@ -972,14 +972,7 @@
           "notes": "Tucker Elementary School gym (New Year's practice schedule)"
         }
       ],
-      "modifications": [
-        {
-          "date": "2026-12-17",
-          "action": "modify",
-          "location": "170 Centre St, Milton, MA 02186",
-          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (moved from Cunningham for special election)"
-        }
-      ]
+      "modifications": []
     },
     "6-F-White": {
       "recurring": [
@@ -1007,14 +1000,7 @@
           "notes": "Tucker Elementary School gym (New Year's practice schedule)"
         }
       ],
-      "modifications": [
-        {
-          "date": "2026-12-17",
-          "action": "modify",
-          "location": "170 Centre St, Milton, MA 02186",
-          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (moved from Cunningham for special election)"
-        }
-      ]
+      "modifications": []
     },
     "6-F-Black": {
       "recurring": [
@@ -1074,7 +1060,14 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2026-12-15",
+          "action": "modify",
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (moved from Cunningham for special election)"
+        }
+      ]
     },
     "5-F-White": {
       "recurring": [
@@ -1094,7 +1087,14 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2026-12-15",
+          "action": "modify",
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (moved from Cunningham for special election)"
+        }
+      ]
     },
     "4-F-Red": {
       "recurring": [
