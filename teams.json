@@ -145,10 +145,10 @@
       "adhoc": [
         {
           "date": "2027-01-02",
-          "time": "17:00",
-          "duration": 90,
-          "location": "75 Edge Hill Rd, Milton, MA 02186",
-          "notes": "Cunningham Elementary School gym (New Year's practice schedule)"
+          "time": "16:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": []
@@ -173,10 +173,10 @@
       "adhoc": [
         {
           "date": "2027-01-02",
-          "time": "17:00",
-          "duration": 90,
-          "location": "75 Edge Hill Rd, Milton, MA 02186",
-          "notes": "Cunningham Elementary School gym (New Year's practice schedule)"
+          "time": "16:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": []
@@ -201,10 +201,10 @@
       "adhoc": [
         {
           "date": "2027-01-02",
-          "time": "15:30",
-          "duration": 90,
-          "location": "55 Edge Hill Rd, Milton, MA 02186",
-          "notes": "Collicot Elementary School gym (New Year's practice schedule)"
+          "time": "17:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": [
@@ -236,10 +236,10 @@
       "adhoc": [
         {
           "date": "2027-01-02",
-          "time": "15:30",
-          "duration": 90,
-          "location": "55 Edge Hill Rd, Milton, MA 02186",
-          "notes": "Collicot Elementary School gym (New Year's practice schedule)"
+          "time": "17:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": [
@@ -264,10 +264,10 @@
       "adhoc": [
         {
           "date": "2027-01-02",
-          "time": "15:30",
-          "duration": 90,
-          "location": "75 Edge Hill Rd, Milton, MA 02186",
-          "notes": "Cunningham Elementary School gym (New Year's practice schedule)"
+          "time": "13:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": []
@@ -292,10 +292,10 @@
       "adhoc": [
         {
           "date": "2027-01-02",
-          "time": "14:00",
-          "duration": 90,
-          "location": "75 Edge Hill Rd, Milton, MA 02186",
-          "notes": "Cunningham Elementary School gym (New Year's practice schedule)"
+          "time": "15:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": [
@@ -327,10 +327,10 @@
       "adhoc": [
         {
           "date": "2027-01-02",
-          "time": "14:00",
-          "duration": 90,
-          "location": "75 Edge Hill Rd, Milton, MA 02186",
-          "notes": "Cunningham Elementary School gym (New Year's practice schedule)"
+          "time": "12:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": [
@@ -362,10 +362,10 @@
       "adhoc": [
         {
           "date": "2027-01-02",
-          "time": "14:00",
-          "duration": 90,
-          "location": "55 Edge Hill Rd, Milton, MA 02186",
-          "notes": "Collicot Elementary School gym (New Year's practice schedule)"
+          "time": "16:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": [
@@ -398,10 +398,10 @@
       "adhoc": [
         {
           "date": "2027-01-02",
-          "time": "14:00",
-          "duration": 90,
-          "location": "55 Edge Hill Rd, Milton, MA 02186",
-          "notes": "Collicot Elementary School gym (New Year's practice schedule)"
+          "time": "16:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": [
@@ -441,10 +441,10 @@
         },
         {
           "date": "2027-01-02",
-          "time": "11:00",
-          "duration": 90,
-          "location": "55 Edge Hill Rd, Milton, MA 02186",
-          "notes": "Collicot Elementary School gym (New Year's practice schedule)"
+          "time": "15:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": [
@@ -522,7 +522,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "11:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "6-M-Gray": {
       "recurring": [
@@ -542,7 +551,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "11:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "5-M-Red": {
       "recurring": [
@@ -562,7 +580,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "09:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "5-M-White": {
       "recurring": [
@@ -582,7 +609,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "09:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "5-M-Black": {
       "recurring": [
@@ -602,7 +638,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "10:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "5-M-Silver": {
       "recurring": [
@@ -622,7 +667,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "10:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "4-M-Red": {
       "recurring": [
@@ -642,7 +696,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "08:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "4-M-Black": {
       "recurring": [
@@ -662,7 +725,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "08:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "4-M-Silver": {
       "recurring": [
@@ -682,7 +754,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "11:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "4-M-White": {
       "recurring": [
@@ -702,7 +783,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "11:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "4-M-Gold": {
       "recurring": [
@@ -722,7 +812,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "08:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "4-M-Gray": {
       "recurring": [
@@ -742,7 +841,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "08:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "8-F-Red": {
       "recurring": [
@@ -791,10 +899,10 @@
       "adhoc": [
         {
           "date": "2027-01-02",
-          "time": "15:30",
-          "duration": 90,
-          "location": "75 Edge Hill Rd, Milton, MA 02186",
-          "notes": "Cunningham Elementary School gym (New Year's practice schedule)"
+          "time": "13:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": [
@@ -826,10 +934,10 @@
       "adhoc": [
         {
           "date": "2027-01-02",
-          "time": "15:30",
-          "duration": 90,
-          "location": "187 Blue Hills Pkwy, Milton, MA 02186",
-          "notes": "Tucker Elementary School gym (New Year's practice schedule)"
+          "time": "15:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": []
@@ -854,10 +962,10 @@
       "adhoc": [
         {
           "date": "2027-01-02",
-          "time": "15:30",
-          "duration": 90,
-          "location": "187 Blue Hills Pkwy, Milton, MA 02186",
-          "notes": "Tucker Elementary School gym (New Year's practice schedule)"
+          "time": "15:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": []
@@ -882,10 +990,10 @@
       "adhoc": [
         {
           "date": "2027-01-02",
-          "time": "11:00",
-          "duration": 90,
-          "location": "55 Edge Hill Rd, Milton, MA 02186",
-          "notes": "Collicot Elementary School gym (New Year's practice schedule)"
+          "time": "12:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": [
@@ -923,6 +1031,14 @@
           "time": "18:00",
           "location": "187 Blue Hills Pkwy, Milton, MA 02186",
           "notes": "Tucker Elementary School gym (ACC closed)"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "14:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ]
     },
@@ -944,7 +1060,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "14:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "6-F-Red": {
       "recurring": [
@@ -967,9 +1092,9 @@
         {
           "date": "2027-01-02",
           "time": "14:00",
-          "duration": 90,
-          "location": "187 Blue Hills Pkwy, Milton, MA 02186",
-          "notes": "Tucker Elementary School gym (New Year's practice schedule)"
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": []
@@ -995,9 +1120,9 @@
         {
           "date": "2027-01-02",
           "time": "14:00",
-          "duration": 90,
-          "location": "187 Blue Hills Pkwy, Milton, MA 02186",
-          "notes": "Tucker Elementary School gym (New Year's practice schedule)"
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ],
       "modifications": []
@@ -1020,7 +1145,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "13:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "6-F-Silver": {
       "recurring": [
@@ -1040,7 +1174,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "13:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "5-F-Red": {
       "recurring": [
@@ -1066,6 +1209,14 @@
           "action": "modify",
           "location": "170 Centre St, Milton, MA 02186",
           "notes": "Milton Academy RSG (Robert Saltonstall Gym) (moved from Cunningham for special election)"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "12:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ]
     },
@@ -1093,6 +1244,14 @@
           "action": "modify",
           "location": "170 Centre St, Milton, MA 02186",
           "notes": "Milton Academy RSG (Robert Saltonstall Gym) (moved from Cunningham for special election)"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "12:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ]
     },
@@ -1126,6 +1285,14 @@
         {
           "date": "2026-12-19",
           "action": "cancel"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "10:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
         }
       ]
     },
@@ -1147,7 +1314,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "09:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "4-F-White": {
       "recurring": [
@@ -1167,7 +1343,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "10:00",
+          "duration": 60,
+          "location": "170 Centre St, Milton, MA 02186",
+          "notes": "Milton Academy RSG (Robert Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     },
     "4-F-Gray": {
       "recurring": [
@@ -1187,7 +1372,16 @@
         }
       ],
       "adhoc": [],
-      "modifications": []
+      "modifications": [
+        {
+          "date": "2027-01-02",
+          "action": "modify",
+          "time": "09:00",
+          "duration": 60,
+          "location": "385 Randolph Ave, Milton, MA 02186",
+          "notes": "Milton Academy CSG (Caroline Saltonstall Gym) (revised New Year's practice schedule)"
+        }
+      ]
     }
   }
 }
